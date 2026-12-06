@@ -11,16 +11,21 @@ var href=function(s){return (s.slug==='index'?'index':s.slug)+'.html'};
 var bar=document.createElement('aside'); bar.className='tour'; bar.setAttribute('aria-label','Thuyết minh tour');
 var prev=STOPS[i-1], next=STOPS[i+1];
 bar.innerHTML='<div class="tour-in">'+
- '<button class="tour-play" type="button" aria-label="Phát thuyết minh"><span class="ic"></span></button>'+
+ '<button class="tour-play" type="button" aria-label="Phát thuyết minh"><span class="ic"></span></button>'+'<button class="tour-open" type="button" aria-label="Mở thanh thuyết minh"><b>Nghe thuyết minh</b><span class="tour-mt">'+(i===0?'Mở đầu':'Chặng '+i+'/'+(N-1))+'</span></button>'+
  '<div class="tour-meta"><p class="tour-k">'+(i===0?'Mở đầu':'Chặng '+i+'/'+(N-1))+' · Thuyết minh giọng đọc AI</p><p class="tour-t">'+S.title+'</p>'+
  '<div class="tour-bar"><span></span></div></div>'+
  '<span class="tour-time">0:00</span>'+
  '<button class="tour-rate" type="button" aria-label="Tốc độ đọc">1×</button>'+
  '<button class="tour-txt" type="button" aria-expanded="false">Lời đọc</button>'+
- '<nav class="tour-nav">'+(prev?'<a href="'+href(prev)+'" class="tp" aria-label="Chặng trước: '+prev.title+'">‹</a>':'')+(next?'<a href="'+href(next)+'" class="tn">Chặng tiếp<span> · '+next.title+'</span> ›</a>':'<a href="index.html" class="tn">Kết thúc tour ›</a>')+'</nav>'+
+ '<button class="tour-min" type="button" aria-label="Thu gọn">⌄</button>'+'<nav class="tour-nav">'+(prev?'<a href="'+href(prev)+'" class="tp" aria-label="Chặng trước: '+prev.title+'">‹</a>':'')+(next?'<a href="'+href(next)+'" class="tn">Chặng tiếp<span> · '+next.title+'</span> ›</a>':'<a href="index.html" class="tn">Kết thúc tour ›</a>')+'</nav>'+
  '</div><div class="tour-script" hidden><p>'+S.text.split('\n').join('</p><p>')+'</p></div>';
 document.body.appendChild(bar); document.body.classList.add('has-tour');
+function mini(v){bar.classList.toggle('mini',v);ss('tourMini',v?'1':'0');if(v){sc.hidden=true;tb.setAttribute('aria-expanded','false')}}
 var a=new Audio('audio/'+S.slug+'.mp3'); a.preload='metadata';
+var tb=bar.querySelector('.tour-txt'),sc=bar.querySelector('.tour-script');
+mini(ss('tourMini')!=='0');
+bar.querySelector('.tour-open').onclick=function(){mini(false)};
+bar.querySelector('.tour-min').onclick=function(){mini(true)};
 var btn=bar.querySelector('.tour-play'), fill=bar.querySelector('.tour-bar span'), tm=bar.querySelector('.tour-time');
 function fmt(t){t=Math.max(0,Math.floor(t||0));return Math.floor(t/60)+':'+('0'+t%60).slice(-2)}
 function ui(){bar.classList.toggle('on',!a.paused);btn.setAttribute('aria-label',a.paused?'Phát thuyết minh':'Tạm dừng')}
@@ -32,7 +37,7 @@ a.onended=function(){ui();bar.classList.add('done')};
 bar.querySelector('.tour-bar').onclick=function(e){if(!a.duration)return;var r=this.getBoundingClientRect();a.currentTime=(e.clientX-r.left)/r.width*a.duration};
 var rates=[1,1.25,0.85],ri=0,rb=bar.querySelector('.tour-rate');
 rb.onclick=function(){ri=(ri+1)%rates.length;a.playbackRate=rates[ri];rb.textContent=String(rates[ri]).replace('.',',')+'×'};
-var tb=bar.querySelector('.tour-txt'),sc=bar.querySelector('.tour-script');
+
 tb.onclick=function(){sc.hidden=!sc.hidden;tb.setAttribute('aria-expanded',String(!sc.hidden))};
 bar.querySelectorAll('.tour-nav a').forEach(function(l){l.addEventListener('click',function(){if(!a.paused||bar.classList.contains('done'))ss('tourAuto','1')})});
 document.querySelectorAll('[data-tour-start]').forEach(function(l){l.addEventListener('click',function(){ss('tourAuto','1')})});

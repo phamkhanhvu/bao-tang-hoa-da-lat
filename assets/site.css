@@ -339,6 +339,7 @@ footer .wrap > div p + p { margin-top: 4px; }
 
 /* Tour thuyết minh */
 body.has-tour { padding-bottom: 92px; }
+body.has-tour:has(.tour.mini) { padding-bottom: 0; }
 .tour { position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; background: rgba(10, 35, 32, .97); color: var(--on-night); border-top: 1px solid var(--line-night); box-shadow: 0 -8px 24px rgba(0,0,0,.18); }
 .tour-in { max-width: 1240px; margin: 0 auto; padding: 12px var(--gut); display: flex; align-items: center; gap: 14px; }
 .tour-play { flex: none; width: 52px; height: 52px; border-radius: 50%; border: 0; background: var(--lamp); cursor: pointer; display: grid; place-items: center; }
@@ -368,6 +369,20 @@ body.has-tour { padding-bottom: 92px; }
   .tour-nav { order: 5; margin-left: auto; }
   .tour-nav .tn span { display: none; }
   body.has-tour { padding-bottom: 130px; }
+  .tour-t { font-size: 16px; }
 }
 .btn-tour { display: inline-flex; align-items: center; gap: 10px; }
 @media (max-width: 860px) { .tour-k { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: 11.5px; } }
+
+.tour-script[hidden] { display: none; }
+.tour-open, .tour-min { display: none; }
+.tour-min { font-size: 18px; line-height: 1; color: var(--on-night); background: none; border: 1px solid var(--line-night); border-radius: 50%; width: 36px; height: 36px; cursor: pointer; flex: none; }
+.tour:not(.mini) .tour-min { display: grid; place-items: center; }
+.tour.mini { left: auto; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom)); border: 1px solid var(--line-night); border-radius: 999px; box-shadow: 0 8px 24px rgba(0,0,0,.28); }
+.tour.mini .tour-in { padding: 6px 16px 6px 6px; gap: 10px; flex-wrap: nowrap; }
+.tour.mini .tour-in > *:not(.tour-play):not(.tour-open) { display: none; }
+.tour.mini .tour-play { width: 44px; height: 44px; }
+.tour.mini .tour-open { display: grid; text-align: left; background: none; border: 0; color: var(--on-night); cursor: pointer; padding: 0; font: inherit; line-height: 1.2; }
+.tour-open b { font-weight: 600; font-size: 14.5px; }
+.tour-open .tour-mt { font-size: 12px; color: var(--on-night-muted); }
+.tour.mini.on .tour-open b::after { content: " · đang phát"; font-weight: 400; color: var(--lamp); }
