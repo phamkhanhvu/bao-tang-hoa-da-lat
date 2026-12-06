@@ -22,7 +22,7 @@ bar.innerHTML='<div class="tour-in">'+
 document.body.appendChild(bar); document.body.classList.add('has-tour');
 function mini(v){bar.classList.toggle('mini',v);ss('tourMini',v?'1':'0');if(v){sc.hidden=true;tb.setAttribute('aria-expanded','false')}}
 var tb=bar.querySelector('.tour-txt'),sc=bar.querySelector('.tour-script');
-mini(ss('tourMini')!=='0');
+mini(ss('tourMini')==='1');
 bar.querySelector('.tour-open').onclick=function(){mini(false)};
 bar.querySelector('.tour-min').onclick=function(){mini(true)};
 var A=new Audio('audio/'+S.slug+'.mp3?v=vbee1'); A.preload='metadata';
