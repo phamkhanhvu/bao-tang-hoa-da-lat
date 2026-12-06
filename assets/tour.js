@@ -1,60 +1,75 @@
-/* Tour có thuyết minh */
+/* Tour có thuyết minh: chuyển chặng không tải lại trang để giọng đọc tự phát (kể cả iPhone) */
 (function(){
 var STOPS=[{"slug": "index", "title": "Lời chào", "text": "Xin chào và chào mừng quý khách đến với Không gian trưng bày, giới thiệu, trải nghiệm văn hóa các làng hoa Đà Lạt, tại Khu phố Hà Đông, phường Lâm Viên.\nNơi đây kể lại câu chuyện của năm làng hoa truyền thống: Hà Đông, Xuân Thành, Thái Phiên, Đa Thiện và Vạn Thành.\nCó một dải lụa rực rỡ mang tên hoa Đà Lạt, được dệt nên từ những bước chân thiên di. Thế hệ trước thắp lửa, thế hệ sau làm bừng sáng cả cao nguyên.\nHành trình tham quan gồm nhiều chặng, đi theo dòng thời gian. Ở mỗi chặng, quý khách có thể nghe thuyết minh, rồi bấm Chặng tiếp theo để đi tiếp.\nMời quý khách bắt đầu từ chặng thứ nhất: Hạt giống ký ức."}, {"slug": "hat-giong", "title": "Hạt giống ký ức", "text": "Chặng một. Hạt giống ký ức, hành trình lan tỏa và tiếp nối.\nLịch sử của năm làng hoa truyền thống không phải là những mảnh ghép rời rạc, mà là một dòng chảy liên tục, nơi thế hệ trước thắp lửa và thế hệ sau làm bừng sáng cả cao nguyên.\nMọi thứ khởi nguyên vào năm 1938. Khi 35 hộ dân từ tỉnh Hà Đông cũ vào lập ấp Hà Đông, họ mang theo sứ mệnh khai hoang trồng rau. Nhưng chính quyết định táo bạo của cụ Ngô Văn Ất, khi đem 2.000 củ giống lay-ơn xứ Bắc gieo xuống nền đất đỏ ba dan, đã làm thay đổi lịch sử. Ấp Hà Đông trở thành cái nôi đầu tiên, chứng minh một chân lý mới: đất lạnh Langbiang sinh ra là để dành cho hoa.\nNăm 1956, 55 con người tiên phong tiến vào thung lũng Đa Thiện. Cũng trong năm ấy, ấp Thái Phiên ra đời, rồi tạo nên cuộc cách mạng nhà kính và đèn đêm.\nỞ Xuân Thọ, nay là Xuân Thành, cụ Trần Sương mang giống lay-ơn về trồng từ năm 1965, biến mảnh đất heo hút thành vựa lay-ơn lớn nhất vùng ven.\nVà tại Vạn Thành, người Hà Nam bền bỉ vỡ đất trên sườn đồi dốc, ghép mầm hồng ngoại lên gốc hồng rừng, tạo nên vương quốc hoa hồng.\nTất cả đan cài vào nhau, gieo những hạt giống ký ức vĩnh cửu vào lòng cao nguyên."}, {"slug": "ha-dong", "title": "Làng hoa Hà Đông", "text": "Chặng hai. Làng hoa Hà Đông, vết chân mở cõi của nghề trồng hoa.\nNăm 1938, những nông dân giỏi nghề từ các làng ven Hồ Tây như Nghi Tàm, Quảng Bá, Tây Tựu lên tàu vào Đà Lạt lập ấp Hà Đông, với sứ mệnh khai hoang, trồng rau tiếp tế.\nSương giá, tuyết rơi và thú dữ ban đêm khiến những vụ mùa đầu thất bại. Nhiều người bỏ cuộc quay về. Những người ở lại đã linh hoạt thay đổi tập quán canh tác để bám trụ.\nBước ngoặt đến khi cụ Ngô Văn Ất đưa gia đình từ Bắc vào, cùng gia tài đặc biệt: 2.000 củ giống lay-ơn. Gieo trên đất đỏ bên suối Cam Ly, hoa nở to, thân mập, tươi lâu, mang lại lợi nhuận vượt xa những luống rau.\nThành công ấy mở lối để cả ấp chuyển hướng. Hà Đông trở thành làng chuyên canh hoa đầu tiên, đặt nền móng cho danh xưng Đà Lạt, thành phố ngàn hoa.\nNgày 16/12/2009, làng hoa Hà Đông được công nhận là Làng nghề truyền thống."}, {"slug": "xuan-tho", "title": "Làng hoa Xuân Thành", "text": "Chặng ba. Làng hoa Xuân Thành, vựa lay-ơn của cao nguyên.\nCách trung tâm Đà Lạt chừng 12 km, Xuân Thọ, nay là Xuân Thành, xưa là dải đất hoang vu giữa rừng thông bạt ngàn. Năm 1954, 50 hộ dân miền Trung thiên di đến đây, khai hoang, vỡ đất, trồng rau màu để mưu sinh.\nYêu cái đẹp, người dân mang xác pháo, margarite, hồng dại về trồng quanh nếp nhà gỗ và hàng rào. Thấy hoa tươi tốt, vài hộ hái mang ra chợ bán, hé mở một hướng đi kinh tế mới.\nNăm 1965, cụ Trần Sương cùng một số hộ tiên phong mạnh dạn du nhập giống hoa lay-ơn. Hoa bung nở rực rỡ, búp to, cành dài, mang lại giá trị vượt ngoài sức tưởng tượng.\nTừ đó, lay-ơn lan khắp xã, thay rau màu thành sinh kế của bao thế hệ, góp hàng triệu cành hoa mỗi dịp Tết đến xuân về.\nNgày 02/01/2016, làng hoa Xuân Thành được công nhận là Làng nghề truyền thống."}, {"slug": "thai-phien", "title": "Làng hoa Thái Phiên", "text": "Chặng bốn. Làng hoa Thái Phiên, dấu chân người miền Trung và khát vọng đổi đời trên miền đất lạnh.\nNăm 1956, những nông dân kiên cường từ Huế, Quảng Nam, Quảng Ngãi, Bình Định dừng chân tại thung lũng đầy cỏ tranh và rừng thông. Họ dựng lán, lập ấp, và đặt tên vùng đất mới theo nhà yêu nước Thái Phiên, để nhắc nhớ khí tiết quê hương.\nKhởi thủy của làng không phải sắc hoa rực rỡ. Để sinh tồn và vượt qua thời bao cấp, người dân cần mẫn trồng bắp cải, khoai tây, hồng, mận, nuôi sống bao thế hệ.\nĐến thập niên chín mươi, người Thái Phiên tiên phong dựng nhà lồng tre, nilon chặn sương muối, và sáng tạo kỹ thuật thắp đèn giúp hoa cúc thân mập, nụ to đều. Hàng triệu bóng đèn vàng biến đêm đen thung lũng thành biển ánh sáng.\nHôm nay, Thái Phiên là thủ phủ hoa cúc lớn nhất Đà Lạt, cung ứng hàng trăm triệu cành hoa cho cả nước mỗi dịp Tết.\nNgày 16/12/2009, làng hoa Thái Phiên được công nhận là Làng nghề truyền thống."}, {"slug": "da-thien", "title": "Làng hoa Đa Thiện", "text": "Chặng năm. Làng hoa Đa Thiện, thủ phủ hoa chất lượng cao.\nNăm 1956, 55 người tiên phong từ ấp Hà Đông và Nghệ Tĩnh tiến sâu vào thung lũng hoang sơ, khai hoang vỡ đất, đặt những viên gạch đầu tiên cho nghề trồng hoa nơi đây.\nTừ nền tảng ấy, Đa Thiện trở thành miền đất hứa, đón nhiều làn sóng di dân cần mẫn từ khắp miền Bắc và miền Trung.\nKinh nghiệm canh tác tinh tế của người miền Bắc hòa quyện với sự bền bỉ của người miền Trung. Người dân không ngừng cải tiến kỹ thuật và ứng dụng công nghệ để nâng tầm cây trồng.\nTừ những mảnh nương hoang năm xưa, Đa Thiện vươn mình thành thủ phủ của nhiều loài hoa có năng suất, chất lượng bậc nhất Đà Lạt, như cẩm chướng, đồng tiền, địa lan.\nNgày 25/12/2017, làng hoa Đa Thiện được công nhận là Làng nghề truyền thống."}, {"slug": "van-thanh", "title": "Làng hoa Vạn Thành", "text": "Chặng sáu. Làng hoa Vạn Thành, vương quốc hoa hồng và nghệ thuật ghép cành trên cao nguyên.\nNăm 1960, những gia đình di dân từ châu thổ sông Hồng, vùng Hà Nam Ninh xưa, vào phía Tây Đà Lạt, chọn vùng đồi núi dốc đứng bị suối Cam Ly chia cắt làm nơi lập ấp.\nTrên những nương bậc thang hẹp, họ trồng bắp cải, su hào, cà chua, dâu tây để cứu đói. Những gánh nước từ suối sâu lên sườn đồi đã thấm đẫm mồ hôi của thế hệ mở cõi.\nThập niên 70–80, người Vạn Thành chuyển sang trồng hoa hồng, và sáng tạo kỹ thuật ghép mầm hồng ngoại lên gốc hồng rừng tầm xuân. Nhờ bộ rễ cắm sâu, chịu sương giá, hoa nở nụ lớn, cánh dày, rực rỡ và bền bỉ.\nBằng trí tuệ và sự cần mẫn, họ biến vạt đồi cằn cỗi thành làng chuyên canh hoa hồng lớn nhất Đà Lạt.\nNgày 31/12/2011, làng hoa Vạn Thành được công nhận là Làng nghề truyền thống."}, {"slug": "gieo-mam", "title": "Những người gieo mầm", "text": "Chặng bảy. Những người gieo mầm, chân dung những nghệ nhân làm nên linh hồn năm làng hoa.\nNông dân Hà Đông mang dòng máu Tràng An tinh tế. Họ trồng hoa như chăm con mọn, chia luống thẳng tắp, ghi chép tỉ mỉ từng hướng gió, hạt sương.\nNông dân Thái Phiên mang khí chất kiên cường của người miền Trung. Họ là những người không ngủ, thức trắng đêm sương muối để căng nilon và thắp đèn cho hoa.\nNông dân Vạn Thành có đôi tay tài hoa và lòng can đảm trên sườn dốc. Họ được ví như những bác sĩ phẫu thuật của núi rừng, ghép mầm hồng ngoại lên gốc tầm xuân gai góc.\nNông dân Xuân Thành có tâm hồn lãng mạn và sự nhạy bén thời cuộc. Họ trồng hoa dại quanh hàng rào giữa bộn bề khai hoang, rồi thồ những gánh hoa lay-ơn len lỏi vào các chợ lớn.\nVà nông dân Đa Thiện cởi mở, giàu tinh thần đổi công. Người gốc Bắc truyền kinh nghiệm ươm hạt, người gốc Trung góp sức đào mương khai phá."}, {"slug": "festival", "title": "Festival Hoa Đà Lạt", "text": "Chặng tám. Festival Hoa Đà Lạt.\nMỗi kỳ festival là một lần hoa Đà Lạt bước ra khỏi vườn và trở thành nhân vật chính giữa phố.\nTiền đề là Lễ hội Sắc hoa Đà Lạt năm 2004. Đến năm 2005, Festival Hoa đầu tiên mang chủ đề Đà Lạt, điểm hẹn muôn sắc hoa, lần đầu đưa hoa ra trưng bày quanh hồ Xuân Hương.\nNăm 2007, chủ đề Hoa Đà Lạt, tôi yêu bạn, tôn vinh người trồng hoa, với đám cưới hoa tập thể của 114 cặp đôi.\nNăm 2012, Thủ tướng Chính phủ công nhận Đà Lạt là Thành phố Festival Hoa Việt Nam.\nQua các kỳ tiếp theo, festival mở rộng về không gian sản xuất của người dân, và năm 2022 kéo dài hai tháng, tri ân người nông dân sau đại dịch.\nNăm 2024, festival kỷ niệm 20 năm Lễ hội Sắc hoa, với triết lý: hoa là người, người là hoa."}, {"slug": "cong-nghe", "title": "Từ đôi bàn tay đến công nghệ", "text": "Chặng chín. Từ đôi bàn tay đến công nghệ.\nTrước những năm 1990, trồng hoa là canh bạc với thời tiết. Sương muối, mưa đá và gió lốc có thể cuốn trôi công sức chỉ trong một đêm.\nCuối thập niên tám mươi, đầu thập niên chín mươi, người trồng hoa dựng nhà lồng bằng tre và nilon, rồi thắp đèn đêm cho hoa cúc.\nSang thế kỷ hai mươi mốt, khung sắt mạ kẽm thay cho tre gỗ, màng plastic tản sáng thay cho nilon, máy móc và cảm biến dần thay sức người.\nThế hệ trồng hoa hôm nay đã trở thành những kỹ sư nông nghiệp trên chính mảnh đất của cha ông.\nTrong cùng một nhà kính, người cha vẫn tưới từng gốc bằng bình tưới thiếc, còn người con điều chỉnh hệ thống tưới nhỏ giọt qua màn hình cảm ứng. Đó không phải là sự thay thế. Đó là sự tiếp nối."}, {"slug": "kho-ky-uc", "title": "Kho ký ức", "text": "Chặng cuối. Kho ký ức.\nMỗi chiếc hộp thiếc, mỗi tấm ảnh ố vàng là một mảnh ký ức của người trồng hoa. Kho ký ức lưu giữ hiện vật từ các gia đình làng hoa: bình tưới, sổ ghi nợ phân bón, thư tay, nông cụ và hạt giống cũ.\nChúng không chỉ là đồ vật. Chúng là câu chuyện.\nNếu quý khách có hiện vật, tư liệu hoặc câu chuyện về nghề trồng hoa Đà Lạt, không gian trưng bày rất mong được tiếp nhận.\nCảm ơn quý khách đã cùng đi hết hành trình. Chúc quý khách một ngày thật đẹp giữa thành phố ngàn hoa."}];
-var path=location.pathname.split('/').pop()||'index.html';
-var slug=path.replace(/\.html$/,'')||'index';
-var i=STOPS.findIndex(function(s){return s.slug===slug});
-if(i<0) return;
-var S=STOPS[i], N=STOPS.length;
+var N=STOPS.length, V='?v=vbee1';
 function ss(k,v){try{if(v===undefined)return sessionStorage.getItem(k);sessionStorage.setItem(k,v)}catch(e){return null}}
-var href=function(s){return (s.slug==='index'?'index':s.slug)+'.html'};
-var bar=document.createElement('aside'); bar.className='tour'; bar.setAttribute('aria-label','Thuyết minh tour');
-var prev=STOPS[i-1], next=STOPS[i+1];
-bar.innerHTML='<div class="tour-in">'+
- '<button class="tour-play" type="button" aria-label="Phát thuyết minh"><span class="ic"></span></button>'+'<button class="tour-open" type="button" aria-label="Mở thanh thuyết minh"><b>Nghe thuyết minh</b><span class="tour-mt">'+(i===0?'Mở đầu':'Chặng '+i+'/'+(N-1))+'</span></button>'+
- '<div class="tour-meta"><p class="tour-k">'+(i===0?'Mở đầu':'Chặng '+i+'/'+(N-1))+'</p><p class="tour-t">'+S.title+'</p>'+
- '<div class="tour-bar"><span></span></div></div>'+
- '<span class="tour-time">0:00</span>'+
- '<button class="tour-rate" type="button" aria-label="Tốc độ đọc">1×</button>'+
- '<button class="tour-txt" type="button" aria-expanded="false">Lời đọc</button>'+
- '<button class="tour-min" type="button" aria-label="Thu gọn">⌄</button>'+'<nav class="tour-nav">'+(prev?'<a href="'+href(prev)+'" class="tp" aria-label="Chặng trước: '+prev.title+'">‹</a>':'')+(next?'<a href="'+href(next)+'" class="tn">Chặng tiếp<span> · '+next.title+'</span> ›</a>':'<a href="index.html" class="tn">Kết thúc tour ›</a>')+'</nav>'+
- '</div><div class="tour-script" hidden><p>'+S.text.split('\n').join('</p><p>')+'</p></div>';
-document.body.appendChild(bar); document.body.classList.add('has-tour');
-function mini(v){bar.classList.toggle('mini',v);ss('tourMini',v?'1':'0');if(v){sc.hidden=true;tb.setAttribute('aria-expanded','false')}}
-var tb=bar.querySelector('.tour-txt'),sc=bar.querySelector('.tour-script');
-mini(ss('tourMini')==='1');
-bar.querySelector('.tour-open').onclick=function(){mini(false)};
-bar.querySelector('.tour-min').onclick=function(){mini(true)};
-var A=new Audio('audio/'+S.slug+'.mp3?v=vbee1'); A.preload='metadata';
-var syn=window.speechSynthesis, vv=null;
-function pickVoice(){ if(!syn) return null; var vs=syn.getVoices().filter(function(v){return /^vi/i.test(v.lang)}); if(!vs.length) return null; vs.sort(function(x,y){function sc(v){return (/premium|enhanced|natural|neural/i.test(v.name)?4:0)+(/google/i.test(v.name)?2:0)+(/linh/i.test(v.name)?3:0)+(v.localService?0:1)} return sc(y)-sc(x)}); return vs[0]; }
-var sents=S.text.replace(/\n/g,' ').match(/[^.!?]+[.!?]*/g).map(function(x){return x.trim()}).filter(Boolean);
-var total=sents.reduce(function(n,x){return n+x.length},0);
-var si=0, speaking=false, rate=1, done0=0;
-var tts={ get paused(){return !speaking}, get currentTime(){var c=0;for(var k=0;k<si;k++)c+=sents[k].length;return c/total*est()}, set currentTime(t){}, get duration(){return est()}, playbackRate:1,
- play:function(){ if(!vv) return A.play(); speaking=true; syn.cancel(); speak(); ui(); tick(); return Promise.resolve(); },
- pause:function(){ speaking=false; syn.cancel(); ui(); } };
-function est(){return total/15/rate}
-function speak(){ if(!speaking) return; if(si>=sents.length){speaking=false;si=0;ui();bar.classList.add('done');tick();return;} var u=new SpeechSynthesisUtterance(sents[si]); u.voice=vv; u.lang=vv.lang; u.rate=rate; u.onend=function(){ if(!speaking) return; si++; tick(); speak(); }; u.onerror=function(e){ if(e.error==='interrupted'||e.error==='canceled') return; speaking=false; ui(); }; syn.speak(u); }
-function tick(){ if(a!==tts) return; fill.style.width=(si/sents.length*100)+'%'; tm.textContent=fmt(tts.currentTime)+' / '+fmt(est()); }
-var a=A;
-function useTTS(){ vv=pickVoice(); if(vv && a!==tts){ if(!A.paused)A.pause(); a=tts; bar.classList.add('tts'); bar.querySelector('.tour-k').textContent=(i===0?'Mở đầu':'Chặng '+i+'/'+(N-1)); tick(); } }
-window.addEventListener('pagehide',function(){ if(syn) syn.cancel(); });
-var btn=bar.querySelector('.tour-play'), fill=bar.querySelector('.tour-bar span'), tm=bar.querySelector('.tour-time');
+function slugOf(u){var p=new URL(u,location.href).pathname.split('/').pop()||'index.html';return p.replace(/\.html$/,'')||'index'}
+function idxOf(u){var s=slugOf(u);return STOPS.findIndex(function(x){return x.slug===s})}
+function href(s){return s.slug+'.html'}
+var A=new Audio(); A.preload='metadata';
+var bar=null, i=-1, rates=[1,1.25,0.85], ri=0;
 function fmt(t){t=Math.max(0,Math.floor(t||0));return Math.floor(t/60)+':'+('0'+t%60).slice(-2)}
-function ui(){bar.classList.toggle('on',!a.paused);btn.setAttribute('aria-label',a.paused?'Phát thuyết minh':'Tạm dừng')}
-btn.onclick=function(){a.paused?a.play().catch(function(){}):a.pause()};
-A.onplay=A.onpause=ui;
-A.ontimeupdate=function(){ if(a!==A) return; fill.style.width=(A.duration?A.currentTime/A.duration*100:0)+'%';tm.textContent=fmt(A.currentTime)+' / '+fmt(A.duration)};
-A.onloadedmetadata=A.ontimeupdate;
+function setSrc(k){var u='audio/'+STOPS[k].slug+'.mp3'+V; if(A.getAttribute('src')!==u){A.src=u;} A.playbackRate=rates[ri];}
+function build(k){
+ i=k; var S=STOPS[i], prev=STOPS[i-1], next=STOPS[i+1], lab=(i===0?'Mở đầu':'Chặng '+i+'/'+(N-1));
+ if(!bar){bar=document.createElement('aside');bar.className='tour';bar.setAttribute('aria-label','Thuyết minh tour');}
+ var wasMini=bar.classList.contains('mini');
+ bar.className='tour'+(wasMini?' mini':'');
+ bar.innerHTML='<div class="tour-in">'+
+ '<button class="tour-play" type="button" aria-label="Phát thuyết minh"><span class="ic"></span></button>'+
+ '<button class="tour-open" type="button" aria-label="Mở thanh thuyết minh"><b>Nghe thuyết minh</b><span class="tour-mt">'+lab+'</span></button>'+
+ '<div class="tour-meta"><p class="tour-k">'+lab+'</p><p class="tour-t">'+S.title+'</p><div class="tour-bar"><span></span></div></div>'+
+ '<span class="tour-time">0:00</span>'+
+ '<button class="tour-rate" type="button" aria-label="Tốc độ đọc">'+String(rates[ri]).replace('.',',')+'×</button>'+
+ '<button class="tour-txt" type="button" aria-expanded="false">Lời đọc</button>'+
+ '<button class="tour-min" type="button" aria-label="Thu gọn">⌄</button>'+
+ '<nav class="tour-nav">'+(prev?'<a href="'+href(prev)+'" class="tp" aria-label="Chặng trước: '+prev.title+'">‹</a>':'')+
+ (next?'<a href="'+href(next)+'" class="tn">Chặng tiếp<span> · '+next.title+'</span> ›</a>':'<a href="index.html" class="tn" data-end>Kết thúc ›</a>')+'</nav>'+
+ '</div><div class="tour-script" hidden><p>'+S.text.split('\n').join('</p><p>')+'</p></div>';
+ if(!bar.parentNode) document.body.appendChild(bar);
+ document.body.classList.add('has-tour');
+ var tb=bar.querySelector('.tour-txt'), sc=bar.querySelector('.tour-script');
+ bar.querySelector('.tour-open').onclick=function(){mini(false)};
+ bar.querySelector('.tour-min').onclick=function(){mini(true)};
+ tb.onclick=function(){sc.hidden=!sc.hidden;tb.setAttribute('aria-expanded',String(!sc.hidden))};
+ bar.querySelector('.tour-play').onclick=function(){A.paused?A.play().catch(function(){}):A.pause()};
+ bar.querySelector('.tour-bar').onclick=function(e){var r=this.getBoundingClientRect();if(A.duration)A.currentTime=(e.clientX-r.left)/r.width*A.duration};
+ var rb=bar.querySelector('.tour-rate'); rb.onclick=function(){ri=(ri+1)%rates.length;A.playbackRate=rates[ri];rb.textContent=String(rates[ri]).replace('.',',')+'×'};
+ bar.querySelectorAll('.tour-nav a').forEach(function(l){ if(l.hasAttribute('data-end')) return; l.addEventListener('click',go)});
+ setSrc(i); ui(); time();
+}
+function mini(v){bar.classList.toggle('mini',v);ss('tourMini',v?'1':'0');if(v){var sc=bar.querySelector('.tour-script');sc.hidden=true;bar.querySelector('.tour-txt').setAttribute('aria-expanded','false')}}
+function ui(){if(!bar)return;bar.classList.toggle('on',!A.paused);bar.querySelector('.tour-play').setAttribute('aria-label',A.paused?'Phát thuyết minh':'Tạm dừng')}
+function time(){if(!bar)return;var f=bar.querySelector('.tour-bar span'),t=bar.querySelector('.tour-time');f.style.width=(A.duration?A.currentTime/A.duration*100:0)+'%';t.textContent=fmt(A.currentTime)+' / '+fmt(A.duration)}
+A.onplay=A.onpause=ui; A.ontimeupdate=A.onloadedmetadata=time;
 A.onended=function(){ui();bar.classList.add('done')};
-// Giọng Vbee (Nona Phạm) trong audio/*.mp3 là nguồn chính; không dùng giọng máy.
-bar.querySelector('.tour-bar').onclick=function(e){var r=this.getBoundingClientRect(),f=(e.clientX-r.left)/r.width; if(a===tts){si=Math.min(sents.length-1,Math.floor(f*sents.length)); if(speaking){syn.cancel();speak();} tick(); return;} if(!A.duration)return;A.currentTime=f*A.duration};
-var rates=[1,1.25,0.85],ri=0,rb=bar.querySelector('.tour-rate');
-rb.onclick=function(){ri=(ri+1)%rates.length;A.playbackRate=rates[ri];rate=rates[ri];if(a===tts&&speaking){syn.cancel();speak();}tick();rb.textContent=String(rates[ri]).replace('.',',')+'×'};
-
-tb.onclick=function(){sc.hidden=!sc.hidden;tb.setAttribute('aria-expanded',String(!sc.hidden))};
-bar.querySelectorAll('.tour-nav a').forEach(function(l){l.addEventListener('click',function(){ss('tourAuto','1')})});
-document.querySelectorAll('[data-tour-start]').forEach(function(l){l.addEventListener('click',function(){ss('tourAuto','1')})});
-if(ss('tourAuto')==='1'){ss('tourAuto','0');a.play().catch(function(){bar.classList.add('nudge');var go=function(e){if(e&&e.target&&e.target.closest&&e.target.closest('.tour-play'))return off();a.play().then(function(){bar.classList.remove('nudge')}).catch(function(){});off()};var ev=['pointerdown','touchend','keydown'];function off(){ev.forEach(function(t){document.removeEventListener(t,go,true)})}ev.forEach(function(t){document.addEventListener(t,go,true)})})}
+function runInline(doc){doc.querySelectorAll('script:not([src])').forEach(function(s){try{(new Function(s.textContent))()}catch(e){}})}
+function load(u,push){
+ return fetch(u).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(h){
+  var d=new DOMParser().parseFromString(h,'text/html');
+  document.title=d.title; document.body.className=d.body.className;
+  [].slice.call(document.body.childNodes).forEach(function(n){if(n!==bar&&!(n.tagName==='SCRIPT'&&n.src))document.body.removeChild(n)});
+  [].slice.call(d.body.childNodes).forEach(function(n){if(n.tagName==='SCRIPT')return;document.body.insertBefore(document.importNode(n,true),bar)});
+  document.body.classList.add('has-tour');
+  runInline(d); hook();
+  if(push) history.pushState({tour:1},'',u);
+  var hs=new URL(u,location.href).hash; if(hs&&document.querySelector(hs)) document.querySelector(hs).scrollIntoView(); else window.scrollTo(0,0);
+ });
+}
+function go(e){
+ var l=e.currentTarget, u=l.getAttribute('href'), k=idxOf(u);
+ if(k<0||e.metaKey||e.ctrlKey||e.shiftKey) return;
+ e.preventDefault();
+ build(k); bar.classList.remove('done');
+ A.currentTime=0; A.play().catch(function(){});   // phát ngay trong cú chạm của khách
+ load(u,true).catch(function(){ss('tourAuto','1');location.href=u});
+}
+function hook(){document.querySelectorAll('[data-tour-start]').forEach(function(l){if(l.__t)return;l.__t=1;l.addEventListener('click',go)})}
+window.addEventListener('popstate',function(){var k=idxOf(location.href);if(k<0){location.reload();return}A.pause();build(k);load(location.href,false).catch(function(){location.reload()})});
+var k0=idxOf(location.href); hook();
+if(k0<0) return;
+history.replaceState({tour:1},'',location.href);
+build(k0);
+if(ss('tourMini')==='1') mini(true);
+if(ss('tourAuto')==='1'){ss('tourAuto','0');A.play().catch(function(){bar.classList.add('nudge')})}
 })();

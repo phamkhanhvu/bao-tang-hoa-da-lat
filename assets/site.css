@@ -357,10 +357,10 @@ body.has-tour:has(.tour.mini) { padding-bottom: 0; }
 .tour-nav { display: flex; gap: 8px; }
 .tour-nav a { text-decoration: none; font-size: 14px; border-radius: 999px; padding: 9px 14px; white-space: nowrap; }
 .tour-nav .tp { border: 1px solid var(--line-night); }
-.tour-nav .tn { background: var(--lamp); color: #1c1a08; font-weight: 700; font-size: 16px; padding: 12px 20px; box-shadow: 0 0 0 0 rgba(240,200,80,.55), 0 6px 18px rgba(0,0,0,.25); animation: tnPulse 2.4s ease-out infinite; }
-.tour-nav .tn:hover { filter: brightness(1.06); }
-.tour.done .tour-nav .tn { animation-duration: 1.2s; transform: scale(1.04); }
-@keyframes tnPulse { 0% { box-shadow: 0 0 0 0 rgba(240,200,80,.6), 0 6px 18px rgba(0,0,0,.25); } 70% { box-shadow: 0 0 0 12px rgba(240,200,80,0), 0 6px 18px rgba(0,0,0,.25); } 100% { box-shadow: 0 0 0 0 rgba(240,200,80,0), 0 6px 18px rgba(0,0,0,.25); } }
+.tour-nav .tn { background: #c8372d; color: #fff; font-weight: 600; font-size: 14px; padding: 9px 16px; animation: tnPulse 2.4s ease-out infinite; }
+.tour-nav .tn:hover { background: #b02e25; }
+.tour.done .tour-nav .tn { animation-duration: 1.2s; }
+@keyframes tnPulse { 0% { box-shadow: 0 0 0 0 rgba(200,55,45,.6); } 70% { box-shadow: 0 0 0 9px rgba(200,55,45,0); } 100% { box-shadow: 0 0 0 0 rgba(200,55,45,0); } }
 @media (prefers-reduced-motion: reduce) { .tour-nav .tn { animation: none; } }
 .tour-script { max-width: 1240px; margin: 0 auto; padding: 0 var(--gut) 16px; max-height: 40vh; overflow: auto; display: grid; gap: .7em; color: var(--on-night-muted); font-size: 15.5px; }
 @media (max-width: 860px) {
@@ -369,7 +369,8 @@ body.has-tour:has(.tour.mini) { padding-bottom: 0; }
   .tour-meta { flex: 1 1 calc(100% - 140px); }
   .tour-time { order: 2; }
   .tour-rate { order: 3; } .tour-txt { order: 4; }
-  .tour-nav { order: 5; margin-left: auto; }
+  .tour-nav { order: 5; margin-left: auto; align-items: center; }
+  .tour-nav .tp { padding: 7px 12px; }
   .tour-nav .tn span { display: none; }
   body.has-tour { padding-bottom: 130px; }
   .tour-t { font-size: 16px; }
