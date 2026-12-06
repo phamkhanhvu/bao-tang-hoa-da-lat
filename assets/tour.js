@@ -21,22 +21,37 @@ bar.innerHTML='<div class="tour-in">'+
  '</div><div class="tour-script" hidden><p>'+S.text.split('\n').join('</p><p>')+'</p></div>';
 document.body.appendChild(bar); document.body.classList.add('has-tour');
 function mini(v){bar.classList.toggle('mini',v);ss('tourMini',v?'1':'0');if(v){sc.hidden=true;tb.setAttribute('aria-expanded','false')}}
-var a=new Audio('audio/'+S.slug+'.mp3'); a.preload='metadata';
 var tb=bar.querySelector('.tour-txt'),sc=bar.querySelector('.tour-script');
 mini(ss('tourMini')!=='0');
 bar.querySelector('.tour-open').onclick=function(){mini(false)};
 bar.querySelector('.tour-min').onclick=function(){mini(true)};
+var A=new Audio('audio/'+S.slug+'.mp3'); A.preload='metadata';
+var syn=window.speechSynthesis, vv=null;
+function pickVoice(){ if(!syn) return null; var vs=syn.getVoices().filter(function(v){return /^vi/i.test(v.lang)}); if(!vs.length) return null; vs.sort(function(x,y){function sc(v){return (/premium|enhanced|natural|neural/i.test(v.name)?4:0)+(/google/i.test(v.name)?2:0)+(/linh/i.test(v.name)?3:0)+(v.localService?0:1)} return sc(y)-sc(x)}); return vs[0]; }
+var sents=S.text.replace(/\n/g,' ').match(/[^.!?]+[.!?]*/g).map(function(x){return x.trim()}).filter(Boolean);
+var total=sents.reduce(function(n,x){return n+x.length},0);
+var si=0, speaking=false, rate=1, done0=0;
+var tts={ get paused(){return !speaking}, get currentTime(){var c=0;for(var k=0;k<si;k++)c+=sents[k].length;return c/total*est()}, set currentTime(t){}, get duration(){return est()}, playbackRate:1,
+ play:function(){ if(!vv) return A.play(); speaking=true; syn.cancel(); speak(); ui(); tick(); return Promise.resolve(); },
+ pause:function(){ speaking=false; syn.cancel(); ui(); } };
+function est(){return total/15/rate}
+function speak(){ if(!speaking) return; if(si>=sents.length){speaking=false;si=0;ui();bar.classList.add('done');tick();return;} var u=new SpeechSynthesisUtterance(sents[si]); u.voice=vv; u.lang=vv.lang; u.rate=rate; u.onend=function(){ if(!speaking) return; si++; tick(); speak(); }; u.onerror=function(e){ if(e.error==='interrupted'||e.error==='canceled') return; speaking=false; ui(); }; syn.speak(u); }
+function tick(){ if(a!==tts) return; fill.style.width=(si/sents.length*100)+'%'; tm.textContent=fmt(tts.currentTime)+' / '+fmt(est()); }
+var a=A;
+function useTTS(){ vv=pickVoice(); if(vv && a!==tts){ if(!A.paused)A.pause(); a=tts; bar.classList.add('tts'); bar.querySelector('.tour-k').textContent=(i===0?'Mở đầu':'Chặng '+i+'/'+(N-1))+' · Giọng đọc AI trên máy'; tick(); } }
+window.addEventListener('pagehide',function(){ if(syn) syn.cancel(); });
 var btn=bar.querySelector('.tour-play'), fill=bar.querySelector('.tour-bar span'), tm=bar.querySelector('.tour-time');
 function fmt(t){t=Math.max(0,Math.floor(t||0));return Math.floor(t/60)+':'+('0'+t%60).slice(-2)}
 function ui(){bar.classList.toggle('on',!a.paused);btn.setAttribute('aria-label',a.paused?'Phát thuyết minh':'Tạm dừng')}
 btn.onclick=function(){a.paused?a.play().catch(function(){}):a.pause()};
-a.onplay=a.onpause=ui;
-a.ontimeupdate=function(){fill.style.width=(a.duration?a.currentTime/a.duration*100:0)+'%';tm.textContent=fmt(a.currentTime)+' / '+fmt(a.duration)};
-a.onloadedmetadata=a.ontimeupdate;
-a.onended=function(){ui();bar.classList.add('done')};
-bar.querySelector('.tour-bar').onclick=function(e){if(!a.duration)return;var r=this.getBoundingClientRect();a.currentTime=(e.clientX-r.left)/r.width*a.duration};
+A.onplay=A.onpause=ui;
+A.ontimeupdate=function(){ if(a!==A) return; fill.style.width=(A.duration?A.currentTime/A.duration*100:0)+'%';tm.textContent=fmt(A.currentTime)+' / '+fmt(A.duration)};
+A.onloadedmetadata=A.ontimeupdate;
+A.onended=function(){ui();bar.classList.add('done')};
+useTTS(); if(syn&&syn.addEventListener) syn.addEventListener('voiceschanged',useTTS); else if(syn) syn.onvoiceschanged=useTTS;
+bar.querySelector('.tour-bar').onclick=function(e){var r=this.getBoundingClientRect(),f=(e.clientX-r.left)/r.width; if(a===tts){si=Math.min(sents.length-1,Math.floor(f*sents.length)); if(speaking){syn.cancel();speak();} tick(); return;} if(!A.duration)return;A.currentTime=f*A.duration};
 var rates=[1,1.25,0.85],ri=0,rb=bar.querySelector('.tour-rate');
-rb.onclick=function(){ri=(ri+1)%rates.length;a.playbackRate=rates[ri];rb.textContent=String(rates[ri]).replace('.',',')+'×'};
+rb.onclick=function(){ri=(ri+1)%rates.length;A.playbackRate=rates[ri];rate=rates[ri];if(a===tts&&speaking){syn.cancel();speak();}tick();rb.textContent=String(rates[ri]).replace('.',',')+'×'};
 
 tb.onclick=function(){sc.hidden=!sc.hidden;tb.setAttribute('aria-expanded',String(!sc.hidden))};
 bar.querySelectorAll('.tour-nav a').forEach(function(l){l.addEventListener('click',function(){if(!a.paused||bar.classList.contains('done'))ss('tourAuto','1')})});
