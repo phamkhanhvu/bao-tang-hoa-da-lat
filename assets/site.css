@@ -616,3 +616,18 @@ footer nav a:hover { color: var(--lamp); }
 .brand { min-width: 0; }
 @media (min-width: 981px) { .nav { gap: clamp(12px, 1.4vw, 24px); } .nav a { font-size: 14px; } }
 @media (min-width: 981px) and (max-width: 1240px) { .brand .bt small { display: none; } }
+
+/* Dải trên cùng: đơn vị quản lý */
+.topbar { background: #081c19; color: var(--lamp); border-bottom: 1px solid rgba(246, 198, 59, .18); }
+.topbar .wrap { display: flex; align-items: center; justify-content: center; min-height: 34px; font: 600 12px/1.3 var(--sans); letter-spacing: .14em; text-transform: uppercase; text-align: center; padding-block: 6px; }
+@media (max-width: 420px) { .topbar .wrap { font-size: 10.5px; letter-spacing: .08em; } }
+.hero-org .ho-n { padding-left: 0; }
+.site-head .wrap { gap: clamp(24px, 3vw, 48px); }
+@media (max-width: 560px) { .brand .bt small .pl { display: none; } }
+@media (min-width: 981px) and (max-width: 1360px) { .brand .bt small .pl { display: none; } }
+.brand .bt small { white-space: normal; max-width: 34ch; line-height: 1.35; }
+@media (min-width: 981px) and (max-width: 1360px) { .brand .bt small { display: block; max-width: 26ch; font-size: 11.5px; } }
+@media (max-width: 560px) { .brand .bt small { font-size: 11px; max-width: 30ch; } }
+.hero .wrap { padding-top: clamp(32px, 5vw, 72px); }
+@media (min-width: 1000px) { .hero-note { margin-top: -36px; } }
+@media (min-width: 981px) and (max-width: 1360px) { .brand .bt small { max-width: 32ch; font-size: 11px; } .nav { gap: 14px; } .nav a { font-size: 13.5px; } }
