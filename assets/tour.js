@@ -48,10 +48,13 @@ function load(u,push){
  return fetch(u).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(h){
   var d=new DOMParser().parseFromString(h,'text/html');
   document.title=d.title; document.body.className=d.body.className;
+  var nl=[].map.call(d.querySelectorAll('link[rel=stylesheet]'),function(l){return l.getAttribute('href')}), ol=[].slice.call(document.querySelectorAll('link[rel=stylesheet]'));
+  if(nl.join('|')!==ol.map(function(l){return l.getAttribute('href')}).join('|')){ol.forEach(function(l){l.remove()});nl.forEach(function(h){var l=document.createElement('link');l.rel='stylesheet';l.href=h;document.head.appendChild(l)});}
+  var mt=d.querySelector('meta[name=theme-color]'),mo=document.querySelector('meta[name=theme-color]'); if(mt&&mo) mo.content=mt.content;
   [].slice.call(document.body.childNodes).forEach(function(n){if(n!==bar&&!(n.tagName==='SCRIPT'&&n.src))document.body.removeChild(n)});
   [].slice.call(d.body.childNodes).forEach(function(n){if(n.tagName==='SCRIPT')return;document.body.insertBefore(document.importNode(n,true),bar)});
   document.body.classList.add('has-tour');
-  runInline(d); hook();
+  runInline(d); hook(); if(window.heritageInit&&d.querySelector('script[src*="heritage.js"]')) window.heritageInit(); else if(d.querySelector('script[src*="heritage.js"]')){var sc=document.createElement('script');sc.src='assets/heritage.js';document.body.appendChild(sc);}
   if(push) history.pushState({tour:1},'',u);
   var hs=new URL(u,location.href).hash; if(hs&&document.querySelector(hs)) document.querySelector(hs).scrollIntoView(); else window.scrollTo(0,0);
  });
