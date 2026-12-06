@@ -631,3 +631,29 @@ footer nav a:hover { color: var(--lamp); }
 .hero .wrap { padding-top: clamp(32px, 5vw, 72px); }
 @media (min-width: 1000px) { .hero-note { margin-top: -36px; } }
 @media (min-width: 981px) and (max-width: 1360px) { .brand .bt small { max-width: 32ch; font-size: 11px; } .nav { gap: 14px; } .nav a { font-size: 13.5px; } }
+
+/* Banner trang chủ: ảnh bên trái, chữ bên phải */
+.home-banner { position: relative; isolation: isolate; background: #0d2421; color: var(--on-night); overflow: hidden; }
+.home-banner .ph-bg { position: absolute; inset: 0; z-index: -1; }
+.home-banner .ph-bg img { width: 100%; height: 100%; object-fit: cover; object-position: left center; }
+.home-banner::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(10, 30, 26, 0) 42%, rgba(10, 30, 26, .3) 62%, rgba(10, 30, 26, .55) 100%); }
+.home-banner .wrap { min-height: clamp(420px, 33.3vw, 720px); display: flex; align-items: center; justify-content: flex-end; padding-block: clamp(40px, 5vw, 80px); }
+.home-banner .txt { width: min(44%, 600px); display: grid; gap: 20px; justify-items: start; }
+.home-banner h1 { font-size: clamp(44px, 5.6vw, 96px); line-height: 1.04; letter-spacing: -0.02em; font-weight: 350; text-shadow: 0 2px 24px rgba(0, 0, 0, .35); }
+.home-banner h1 .l2 { display: block; white-space: nowrap; }
+.home-banner p { color: #d5e1d8; font-size: clamp(16px, 1.3vw, 19px); max-width: 36ch; }
+.home-banner .ph-cap { position: absolute; left: var(--gut); bottom: 12px; font-size: 11.5px; color: rgba(255, 255, 255, .72); text-shadow: 0 1px 4px rgba(0, 0, 0, .6); }
+.hero-garden .wrap { padding-top: clamp(28px, 4vw, 56px); }
+.garden-intro { color: var(--on-night-muted); font-size: 15px; text-align: center; }
+.hero-garden .hero-note { display: none; }
+@media (max-width: 860px) {
+  .home-banner .ph-bg { position: relative; display: block; aspect-ratio: 4 / 3; z-index: 0; }
+  .home-banner .ph-bg img { object-position: 18% center; }
+  .home-banner .ph-bg::after { content: ""; position: absolute; inset: auto 0 0; height: 45%; background: linear-gradient(180deg, rgba(13, 36, 33, 0), #0d2421); }
+  .home-banner::before { display: none; }
+  .home-banner .wrap { min-height: 0; display: block; padding-block: 0 40px; margin-top: -40px; position: relative; }
+  .home-banner .txt { width: 100%; }
+  .home-banner h1 { font-size: clamp(44px, 12.5vw, 72px); }
+  .home-banner .btn { width: 100%; text-align: center; }
+  .home-banner .ph-cap { top: 12px; bottom: auto; left: auto; right: 12px; }
+}
