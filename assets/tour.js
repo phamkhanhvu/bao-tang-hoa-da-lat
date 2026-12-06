@@ -25,7 +25,7 @@ var tb=bar.querySelector('.tour-txt'),sc=bar.querySelector('.tour-script');
 mini(ss('tourMini')!=='0');
 bar.querySelector('.tour-open').onclick=function(){mini(false)};
 bar.querySelector('.tour-min').onclick=function(){mini(true)};
-var A=new Audio('audio/'+S.slug+'.mp3'); A.preload='metadata';
+var A=new Audio('audio/'+S.slug+'.mp3?v=vbee1'); A.preload='metadata';
 var syn=window.speechSynthesis, vv=null;
 function pickVoice(){ if(!syn) return null; var vs=syn.getVoices().filter(function(v){return /^vi/i.test(v.lang)}); if(!vs.length) return null; vs.sort(function(x,y){function sc(v){return (/premium|enhanced|natural|neural/i.test(v.name)?4:0)+(/google/i.test(v.name)?2:0)+(/linh/i.test(v.name)?3:0)+(v.localService?0:1)} return sc(y)-sc(x)}); return vs[0]; }
 var sents=S.text.replace(/\n/g,' ').match(/[^.!?]+[.!?]*/g).map(function(x){return x.trim()}).filter(Boolean);
@@ -48,7 +48,7 @@ A.onplay=A.onpause=ui;
 A.ontimeupdate=function(){ if(a!==A) return; fill.style.width=(A.duration?A.currentTime/A.duration*100:0)+'%';tm.textContent=fmt(A.currentTime)+' / '+fmt(A.duration)};
 A.onloadedmetadata=A.ontimeupdate;
 A.onended=function(){ui();bar.classList.add('done')};
-useTTS(); if(syn&&syn.addEventListener) syn.addEventListener('voiceschanged',useTTS); else if(syn) syn.onvoiceschanged=useTTS;
+// Giọng Vbee (Nona Phạm) trong audio/*.mp3 là nguồn chính; không dùng giọng máy.
 bar.querySelector('.tour-bar').onclick=function(e){var r=this.getBoundingClientRect(),f=(e.clientX-r.left)/r.width; if(a===tts){si=Math.min(sents.length-1,Math.floor(f*sents.length)); if(speaking){syn.cancel();speak();} tick(); return;} if(!A.duration)return;A.currentTime=f*A.duration};
 var rates=[1,1.25,0.85],ri=0,rb=bar.querySelector('.tour-rate');
 rb.onclick=function(){ri=(ri+1)%rates.length;A.playbackRate=rates[ri];rate=rates[ri];if(a===tts&&speaking){syn.cancel();speak();}tick();rb.textContent=String(rates[ri]).replace('.',',')+'×'};
