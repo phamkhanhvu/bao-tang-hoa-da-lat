@@ -114,7 +114,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 300; font-variation-setting
 .garden-labels .sp2 { font-size: 13px; color: var(--on-night-muted); }
 .garden-labels a:hover .nm { text-decoration: underline; text-underline-offset: 4px; }
 @media (min-width: 1000px) {
-  .hero-note { position: absolute; right: var(--gut); top: calc(clamp(28px, 5vw, 64px) + clamp(46px, 8.6vw, 132px) * 1.06 + 14px); margin: 0; z-index: 2; }
+  .hero-note { position: absolute; right: var(--gut); top: calc(clamp(28px, 5vw, 64px) + clamp(46px, 8.6vw, 132px) * 1.06 + 14px + 64px); margin: 0; z-index: 2; }
 }
 @media (max-width: 640px) { .garden-labels .sp2 { display: none; } }
 
@@ -312,3 +312,8 @@ footer nav a { text-underline-offset: 4px; }
 .essay-fig { margin: clamp(8px, 2vw, 20px) 0; max-width: 520px; }
 .essay-fig.r { justify-self: end; }
 .essay-fig img { width: 100%; height: auto; }
+.brand .bt { display: grid; line-height: 1.15; }
+.brand .bt b { font-weight: 400; }
+.brand .bt small { font: 400 12px/1.2 var(--sans); color: var(--on-night-muted); letter-spacing: .02em; }
+.hero-org { font-size: clamp(12px, 1.1vw, 14px); letter-spacing: .04em; text-transform: uppercase; color: var(--on-night-muted); margin-bottom: 18px; line-height: 1.5; height: 3em; overflow: visible; }
+footer .wrap > div p + p { margin-top: 4px; }
