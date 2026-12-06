@@ -417,3 +417,4 @@ body.has-tour:has(.tour.mini) .foot-site { padding-bottom: 32px; }
   .tour-t { font-size: 16px; }
 }
 .overlay[hidden] { display: none; }
+@media (max-width: 1099px) { .scroll-cue { display: none; } }
