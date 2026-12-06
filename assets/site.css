@@ -565,3 +565,21 @@ footer nav a:hover { color: var(--lamp); }
 
 /* Ghi chú biên tập gọn hơn */
 .verify summary { font-size: 14px; }
+
+/* Tiêu đề trang chủ: căn lại */
+.hero-org { height: auto; display: grid; gap: 6px; margin-bottom: clamp(14px, 2vw, 22px); text-transform: none; letter-spacing: 0; }
+.hero-org .ho-k { display: flex; align-items: center; gap: 12px; font: 600 12px/1.4 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--lamp); }
+.hero-org .ho-k::before { content: ""; width: 28px; height: 1px; background: currentColor; flex: none; }
+.hero-org .ho-n { font: 400 clamp(14.5px, 1.2vw, 16px)/1.5 var(--sans); color: var(--on-night-muted); max-width: 46ch; padding-left: 40px; }
+.hero h1 .l2 { white-space: nowrap; }
+@media (max-width: 999px) {
+  .hero h1 { font-size: clamp(44px, 12.5vw, 84px); line-height: 1.05; }
+  .hero h1 .l2 { display: block; }
+  .hero-org .ho-n { padding-left: 0; }
+}
+.hero-org .ho-n { max-width: 62ch; }
+@media (min-width: 1000px) { .hero-note { margin-top: 28px; } }
+@media (max-width: 560px) {
+  .hero-org .ho-k { font-size: 11px; letter-spacing: .08em; gap: 10px; }
+  .hero-org .ho-k::before { width: 18px; }
+}
