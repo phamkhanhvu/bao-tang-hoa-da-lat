@@ -340,7 +340,7 @@ footer .wrap > div p + p { margin-top: 4px; }
 /* Tour thuyết minh */
 body.has-tour { padding-bottom: 92px; }
 body.has-tour:has(.tour.mini) { padding-bottom: 0; }
-.tour { position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; background: rgba(10, 35, 32, .97); color: var(--on-night); border-top: 1px solid var(--line-night); box-shadow: 0 -8px 24px rgba(0,0,0,.18); }
+.tour { position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; background: #0a2320; color: var(--on-night); border-top: 1px solid var(--line-night); box-shadow: 0 -8px 24px rgba(0,0,0,.18); }
 .tour-in { max-width: 1240px; margin: 0 auto; padding: 12px var(--gut); display: flex; align-items: center; gap: 14px; }
 .tour-play { flex: none; width: 52px; height: 52px; border-radius: 50%; border: 0; background: var(--lamp); cursor: pointer; display: grid; place-items: center; }
 .tour-play .ic { width: 0; height: 0; border-left: 16px solid #1c1a08; border-top: 10px solid transparent; border-bottom: 10px solid transparent; margin-left: 4px; }
@@ -370,7 +370,11 @@ body.has-tour:has(.tour.mini) { padding-bottom: 0; }
   .tour-time { order: 2; }
   .tour-rate { order: 3; } .tour-txt { order: 4; }
   .tour-nav { order: 5; margin-left: auto; align-items: center; }
-  .tour-nav .tp { padding: 7px 12px; }
+  .tour-nav .tp { padding: 7px 11px; }
+  .tour-nav { gap: 6px; }
+  .tour-nav .tn { padding: 8px 13px; }
+  .tour-rate, .tour-txt { padding: 6px 10px; }
+  .tour-in { column-gap: 8px; }
   .tour-nav .tn span { display: none; }
   body.has-tour { padding-bottom: 130px; }
   .tour-t { font-size: 16px; }
