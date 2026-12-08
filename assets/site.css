@@ -669,3 +669,21 @@ footer nav a:hover { color: var(--lamp); }
   .nav a { padding: 12px 0; border-bottom: 1px solid var(--line-night); font-size: 15px; }
   .brand .bt small { display: block; max-width: none; font-size: 12px; }
 }
+
+/* Câu chuyện 5 làng hoa */
+.vintro { max-width: 760px; margin-bottom: clamp(32px, 5vw, 56px); }
+.vcards { list-style: none; padding: 0; margin: 0; display: grid; gap: clamp(20px, 3vw, 32px); counter-reset: vc; }
+.vc { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); background: linear-gradient(180deg, #fff, #f3f6ee); border: 1px solid rgba(24, 34, 31, .14); border-radius: 12px; overflow: hidden; box-shadow: 0 14px 32px -22px rgba(15, 47, 43, .4); }
+.vc-pic { display: block; min-height: 240px; }
+.vc-pic img { width: 100%; height: 100%; object-fit: cover; object-position: left center; transition: transform .8s ease; }
+.vc:hover .vc-pic img { transform: scale(1.03); }
+.vc-body { padding: clamp(20px, 3vw, 36px); display: grid; gap: 10px; align-content: center; justify-items: start; }
+.vc-yr { display: flex; align-items: center; gap: 10px; font: 600 12.5px/1.3 var(--sans); letter-spacing: .1em; text-transform: uppercase; color: #a8472f; }
+.vc-yr .fl { font-size: 28px; }
+.vc h2 { font-size: clamp(28px, 3vw, 40px); line-height: 1.15; }
+.vc h2 a { text-decoration: none; color: inherit; }
+.vc h2 a:hover { color: #a8472f; }
+.vc-body > p:not(.vc-yr) { color: #2a3632; font-size: 17px; }
+.vc-go { margin-top: 8px; font-size: 15px; padding: 12px 20px; }
+@media (max-width: 760px) { .vc { grid-template-columns: 1fr; } .vc-pic { min-height: 0; aspect-ratio: 16 / 9; } .vc-go { width: 100%; text-align: center; } }
+@media (max-width: 980px) { .brand { flex: 0 1 auto; min-width: 0; } .brand .bt { min-width: 0; } }
