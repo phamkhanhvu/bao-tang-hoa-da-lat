@@ -687,3 +687,8 @@ footer nav a:hover { color: var(--lamp); }
 .vc-go { margin-top: 8px; font-size: 15px; padding: 12px 20px; }
 @media (max-width: 760px) { .vc { grid-template-columns: 1fr; } .vc-pic { min-height: 0; aspect-ratio: 16 / 9; } .vc-go { width: 100%; text-align: center; } }
 @media (max-width: 980px) { .brand { flex: 0 1 auto; min-width: 0; } .brand .bt { min-width: 0; } }
+
+/* Nút nhạc nền */
+.nhac-btn { position: fixed; left: 16px; bottom: 16px; z-index: 31; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; font: 400 20px/1 var(--serif); color: var(--on-night); background: linear-gradient(180deg, #154740, #0a2320); border: 1px solid rgba(234, 241, 231, .35); box-shadow: 0 4px 14px rgba(0, 0, 0, .3); cursor: pointer; transition: bottom .3s ease, opacity .2s; }
+.nhac-btn:hover { border-color: var(--lamp); color: var(--lamp); }
+.nhac-btn.off { opacity: .6; }

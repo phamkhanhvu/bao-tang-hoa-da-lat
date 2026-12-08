@@ -6,7 +6,7 @@ function ss(k,v){try{if(v===undefined)return sessionStorage.getItem(k);sessionSt
 function slugOf(u){var p=new URL(u,location.href).pathname.split('/').pop()||'index.html';return p.replace(/\.html$/,'')||'index'}
 function idxOf(u){var s=slugOf(u);return STOPS.findIndex(function(x){return x.slug===s})}
 function href(s){return s.slug+'.html'}
-var A=new Audio(); A.preload='metadata';
+var A=new Audio(); A.preload='metadata'; window.tourAudio=A;
 var bar=null, i=-1, rates=[1,1.25,0.85], ri=0;
 function fmt(t){t=Math.max(0,Math.floor(t||0));return Math.floor(t/60)+':'+('0'+t%60).slice(-2)}
 function setSrc(k){var u='audio/'+STOPS[k].slug+'.mp3'+V; if(A.getAttribute('src')!==u){A.src=u;} A.playbackRate=rates[ri];}
@@ -48,8 +48,8 @@ function load(u,push){
  return fetch(u).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(h){
   var d=new DOMParser().parseFromString(h,'text/html');
   document.title=d.title; document.body.className=d.body.className;
-  [].slice.call(document.body.childNodes).forEach(function(n){if(n!==bar&&!(n.tagName==='SCRIPT'&&n.src))document.body.removeChild(n)});
-  [].slice.call(d.body.childNodes).forEach(function(n){if(n.tagName==='SCRIPT')return;document.body.insertBefore(document.importNode(n,true),bar)});
+  [].slice.call(document.body.childNodes).forEach(function(n){if(n!==bar&&!(n.tagName==='SCRIPT'&&n.src)&&!(n.nodeType===1&&n.hasAttribute('data-keep')))document.body.removeChild(n)});
+  [].slice.call(d.body.childNodes).forEach(function(n){if(n.tagName==='SCRIPT')return;document.body.insertBefore(document.importNode(n,true),bar.parentNode===document.body?bar:null)});
   document.body.classList.add('has-tour');
   runInline(d); hook();
   if(push) history.pushState({tour:1},'',u);
