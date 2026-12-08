@@ -2,7 +2,7 @@
    Trình duyệt không cho tự phát nhạc khi chưa chạm, nên nhạc bắt đầu ở lần chạm/nhấn đầu tiên. */
 (function () {
   if (window.__nhac) return; window.__nhac = 1;
-  var VOL = 0.12, DUCK = 0.025, KEY = 'nhacNen', POS = 'nhacNenPos';
+  var VOL = 0.07, DUCK = 0.015, KEY = 'nhacNen', POS = 'nhacNenPos';
   function get(k, s) { try { return (s ? sessionStorage : localStorage).getItem(k); } catch (e) { return null; } }
   function set(k, v, s) { try { (s ? sessionStorage : localStorage).setItem(k, v); } catch (e) {} }
   var on = get(KEY) !== '0';
