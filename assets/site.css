@@ -692,3 +692,8 @@ footer nav a:hover { color: var(--lamp); }
 .nhac-btn { position: fixed; left: 16px; bottom: 16px; z-index: 31; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; font: 400 20px/1 var(--serif); color: var(--on-night); background: linear-gradient(180deg, #154740, #0a2320); border: 1px solid rgba(234, 241, 231, .35); box-shadow: 0 4px 14px rgba(0, 0, 0, .3); cursor: pointer; transition: bottom .3s ease, opacity .2s; }
 .nhac-btn:hover { border-color: var(--lamp); color: var(--lamp); }
 .nhac-btn.off { opacity: .6; }
+.vc.kt h2 { font-size: clamp(22px, 2.2vw, 30px); }
+.kt-row { font-size: 15.5px !important; line-height: 1.6; }
+.kt-row b { color: #1f3d31; }
+.kt-poster { margin: 0 0 clamp(40px, 6vw, 72px); border: 1px solid rgba(24, 34, 31, .14); border-radius: 10px; overflow: hidden; box-shadow: 0 18px 40px -26px rgba(15, 47, 43, .5); }
+.kt-poster img { width: 100%; height: auto; display: block; }
