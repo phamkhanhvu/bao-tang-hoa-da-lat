@@ -11,7 +11,7 @@
 
   var b = document.createElement('button');
   b.type = 'button'; b.className = 'nhac-btn'; b.setAttribute('data-keep', '');
-  function label() { b.setAttribute('aria-pressed', String(on)); b.setAttribute('aria-label', on ? 'Tắt nhạc nền' : 'Bật nhạc nền'); b.title = b.getAttribute('aria-label'); b.innerHTML = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/>' + (on ? '' : '<path d="M3 3l18 18"/>') + '</svg>'; b.classList.toggle('off', !on); }
+  function label() { b.setAttribute('aria-pressed', String(on)); b.setAttribute('aria-label', (document.documentElement.lang==='en' ? (on ? 'Turn off background music' : 'Turn on background music') : (on ? 'Tắt nhạc nền' : 'Bật nhạc nền'))); b.title = b.getAttribute('aria-label'); b.innerHTML = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/>' + (on ? '' : '<path d="M3 3l18 18"/>') + '</svg>'; b.classList.toggle('off', !on); }
   label();
   function fade(to) { var from = M.volume, st = performance.now(); (function f(t) { var k = Math.min(1, (t - st) / 600); M.volume = from + (to - from) * k; if (k < 1) requestAnimationFrame(f); })(st); }
   function target() { var a = window.tourAudio; return a && !a.paused ? DUCK : VOL; }

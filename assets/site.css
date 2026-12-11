@@ -711,3 +711,9 @@ footer nav a:hover { color: var(--lamp); }
 
 .kh-grid.fit .kh-pic{background:#f3eee6}
 .kh-grid.fit .kh-pic img{aspect-ratio:4/3;object-fit:contain;background:#f3eee6}
+
+/* Chuyển ngôn ngữ (trên dải Ủy ban) */
+.topbar .wrap{position:relative}
+.lang-sw{position:absolute;right:0;top:50%;transform:translateY(-50%);display:inline-flex;align-items:center;gap:6px;padding:2px 8px;border:1px solid currentColor;border-radius:3px;font-size:.7rem;font-weight:700;letter-spacing:.1em;line-height:1.5;text-decoration:none;color:inherit;opacity:.9}
+.lang-sw:hover{opacity:1;background:rgba(255,255,255,.1)}
+@media (max-width:600px){.topbar .wrap{padding-right:52px;text-align:left}}
