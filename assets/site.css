@@ -716,4 +716,7 @@ footer nav a:hover { color: var(--lamp); }
 .topbar .wrap{position:relative}
 .lang-sw{position:absolute;right:0;top:50%;transform:translateY(-50%);display:inline-flex;align-items:center;gap:6px;padding:2px 8px;border:1px solid currentColor;border-radius:3px;font-size:.7rem;font-weight:700;letter-spacing:.1em;line-height:1.5;text-decoration:none;color:inherit;opacity:.9}
 .lang-sw:hover{opacity:1;background:rgba(255,255,255,.1)}
-@media (max-width:600px){.topbar .wrap{padding-right:52px;text-align:left}}
+@media (max-width:600px){.topbar .wrap{padding-right:74px;text-align:left}}
+.lang-sw{background:#c8372d;border-color:#c8372d;color:#fff;opacity:1;padding:3px 10px 3px 6px;border-radius:4px;box-shadow:0 1px 3px rgba(0,0,0,.35)}
+.lang-sw:hover{background:#a92b22;border-color:#a92b22}
+.lang-sw .flag{width:20px;height:13px;flex:none;border-radius:2px;box-shadow:0 0 0 1px rgba(255,255,255,.5)}
