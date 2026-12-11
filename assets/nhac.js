@@ -6,7 +6,7 @@
   function get(k, s) { try { return (s ? sessionStorage : localStorage).getItem(k); } catch (e) { return null; } }
   function set(k, v, s) { try { (s ? sessionStorage : localStorage).setItem(k, v); } catch (e) {} }
   var on = get(KEY) !== '0';
-  var M = new Audio('audio/nhac-nen.mp3?v=1'); M.loop = true; M.preload = 'none'; M.volume = 0;
+  var M = new Audio((//en//.test(location.pathname)?'../':'')+'audio/nhac-nen.mp3?v=1'); M.loop = true; M.preload = 'none'; M.volume = 0;
   var t0 = parseFloat(get(POS, 1) || '0'); if (t0 > 0) M.addEventListener('loadedmetadata', function () { try { M.currentTime = t0 % (M.duration || 1); } catch (e) {} }, { once: true });
 
   var b = document.createElement('button');
